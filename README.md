@@ -104,11 +104,6 @@ Measured on the **time-ordered test set** (the latest 20% of transactions).
 
 <!-- TODO: fill from notebook cell 8 output, then delete this comment -->
 
-### 📊 Plots
-
-![PR curves](assets/pr_curves.png)
-![Confusion matrix](assets/confusion_matrix.png)
-![SHAP summary](assets/shap_summary.png)
 
 ---
 
